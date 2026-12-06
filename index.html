@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aplicación web de código abierto para leer y compartir devocionales bíblicos diarios." />
+  <title>Devocional Diario</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Devocional Diario</div>
+    <button id="theme-toggle" class="btn-ghost" aria-label="Cambiar tema">Modo oscuro</button>
+  </header>
+
+  <main class="container">
+    <article id="devocional-card" class="card">
+      <div class="meta">
+        <time id="fecha"></time>
+        <span id="etiquetas" class="tags"></span>
+      </div>
+
+      <h1 id="titulo">Cargando devocional...</h1>
+
+      <blockquote class="verse-box">
+        <p id="versiculo"></p>
+        <footer>— <cite id="referencia"></cite> <small id="version"></small></footer>
+      </blockquote>
+
+      <section class="section">
+        <h2>Reflexión</h2>
+        <p id="reflexion"></p>
+      </section>
+
+      <section class="section prayer">
+        <h2>Oración</h2>
+        <p id="oracion"></p>
+      </section>
+
+      <div class="author" id="autor"></div>
+
+      <div class="actions">
+        <div class="nav-buttons">
+          <button id="prev-btn" class="btn">← Anterior</button>
+          <button id="next-btn" class="btn">Siguiente →</button>
+        </div>
+        <button id="share-btn" class="btn-primary">Compartir</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Proyecto de código abierto ·
+      <a href="https://github.com/tu-usuario/devocional-diario" target="_blank" rel="noopener">
+        Contribuir en GitHub
+      </a>
+    </p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
